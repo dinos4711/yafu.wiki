@@ -23,3 +23,11 @@ The last command starts yafu as a small web server at the machine on which the c
 ### HTTPS
 If you want to use HTTPS to access your yafu server, follow the instructions found [here](https://drissamri.be/blog/java/enable-https-in-spring-boot/).
 
+### Basic authentication
+If you need to use basic authentication place a file called basic-auth.properties in the root directory of yafu with the following content:
+
+` user=theDesiredUsername`
+
+` password=theDesiredPassword`
+
+and set the properties accordingly.
